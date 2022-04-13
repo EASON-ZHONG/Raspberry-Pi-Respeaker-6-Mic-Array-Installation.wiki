@@ -9,6 +9,21 @@ List of hardware requirement:
 Reference:
 
 [ReSpeaker 6-Mic Circular Array Pi HAT](https://wiki.seeedstudio.com/cn/ReSpeaker_6-Mic_Circular_Array_kit_for_Raspberry_Pi/)
+## Get Start
+The assembly process of 6-Mic-Array and initial setting of RaspberryPi can be found in official web [ReSpeaker 6-Mic Circular Array Pi HAT](https://wiki.seeedstudio.com/cn/ReSpeaker_6-Mic_Circular_Array_kit_for_Raspberry_Pi/). You just need to follow the step and it is easy to complete for those steps.
 
-The assembly process of 6-Mic-Array and initial setting of RaspberryPi can be found in official web [ReSpeaker 6-Mic Circular Array Pi HAT](https://wiki.seeedstudio.com/cn/ReSpeaker_6-Mic_Circular_Array_kit_for_Raspberry_Pi/). You just need to follow the step.
+![](https://files.seeedstudio.com/wiki/Bazaar_file/107990055/img/6-mic_array_assemble.gif)
 
+However, if you want to implement those functions on RaspberryPi, there are lots of traps in the following steps.
+### **Step 1. Install seeed-voicecard driver**
+`> sudo apt-get update>sudo apt-get upgrade > > > `
+
+**Note: **If you are the user from China, please notice that do not use the mirror source of TsingHua University, since the package update is not immediately  enough, and some error may happened in following steps. installation
+
+***
+
+**Step 2.Check the Sound Card**
+
+
+***
+**Realtime Sound Source Localization and Tracking**
