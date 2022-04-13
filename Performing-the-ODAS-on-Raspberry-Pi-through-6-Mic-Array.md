@@ -20,10 +20,10 @@ However, if you want to implement those functions on RaspberryPi, there are lots
 
 **Note: **If you are the user from China, please notice that do not use the mirror source of TsingHua University, since the package update is not immediately  enough, and some error may happened in following steps. installation
 
+
+
+### **Step 2.Check the Sound Card**
+
+
 ***
-
-**Step 2.Check the Sound Card**
-
-
-***
-**Realtime Sound Source Localization and Tracking**
+## Realtime Sound Source Localization and Tracking
